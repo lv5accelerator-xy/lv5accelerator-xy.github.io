@@ -1,5 +1,7 @@
 # lv5accelerator-xy.github.io
 
+**简体中文** | [English](README.en.md)
+
 个人 GitHub Pages 主页：项目入口列表，以及仓库改名后的旧地址跳转。
 
 | 旧地址 | 新地址 |
