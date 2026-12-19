@@ -4,6 +4,8 @@
 
 个人 GitHub Pages 主页：项目入口列表，以及仓库改名后的旧地址跳转。
 
+[打开项目主页](https://lv5accelerator-xy.github.io/)
+
 | 旧地址 | 新地址 |
 | --- | --- |
 | `/my-html-game/` | `/starfall-homecoming/` |
