@@ -4,6 +4,8 @@
 
 Personal GitHub Pages home page: a list of project entry points, plus redirects from old addresses after repositories were renamed.
 
+[Open the project home page](https://lv5accelerator-xy.github.io/)
+
 | Old address | New address |
 | --- | --- |
 | `/my-html-game/` | `/starfall-homecoming/` |
