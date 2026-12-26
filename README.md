@@ -6,6 +6,10 @@
 
 [打开项目主页](https://lv5accelerator-xy.github.io/)
 
+## 游戏试玩
+
+- [《纸归人 · 雨夜归宅》公开网页试玩](https://lv5accelerator-xy.github.io/zhi-gui-ren/)：第一人称中式民俗恐怖序章。
+
 | 旧地址 | 新地址 |
 | --- | --- |
 | `/my-html-game/` | `/starfall-homecoming/` |
